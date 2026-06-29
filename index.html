@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Javascript Form Assignment</title>
+<style>
+body{font-family:Arial;background:#f5f5f5;padding:20px;display:flex;justify-content:center}
+.form-box{background:white;padding:25px;border-radius:8px;box-shadow:0 2px 8px #ccc;width:100%;max-width:400px}
+h2{text-align:center;margin-bottom:20px}
+label{display:block;margin-top:12px;font-weight:bold;font-size:14px}
+input,textarea{width:100%;padding:10px;margin-top:5px;border:1px solid #ccc;border-radius:4px;box-sizing:border-box;font-size:14px}
+button{width:100%;padding:12px;margin-top:20px;background:#4CAF50;color:white;border:none;border-radius:4px;font-size:16px;cursor:pointer}
+button:hover{background:#45a049}
+.error{color:red;font-size:12px;margin-top:3px;display:none}
+.success{color:green;text-align:center;margin-top:15px;font-weight:bold;display:none}
+</style>
+</head>
+<body>
+
+<div class="form-box">
+<h2>Javascript Form</h2>
+
+<form id="myForm">
+<label>Name:</label>
+<input type="text" id="name">
+<span id="nameError" class="error">Name required</span>
+
+<label>Email:</label>
+<input type="email" id="email">
+<span id="emailError" class="error">Valid email required</span>
+
+<label>Password:</label>
+<input type="password" id="password">
+<span id="passError" class="error">Password required</span>
+
+<label>Confirm Password:</label>
+<input type="password" id="cpassword">
+<span id="cpassError" class="error">Passwords do not match</span>
+
+<label>Address:</label>
+<textarea id="address" rows="3"></textarea>
+<span id="addError" class="error">Address required</span>
+
+<label>Contact No:</label>
+<input type="text" id="contact">
+<span id="conError" class="error">Contact required</span>
+
+<button type="submit">Submit</button>
+</form>
+
+<p id="successMsg" class="success">Form Submitted Successfully!</p>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
